@@ -37,12 +37,12 @@ jobs:
 
     - name: Build Docker Image
       run: |
-        docker build -t naveen/employee-app:latest .
+        docker build -t naveenthammisetty979/employee-app:latest .
 
 
     - name: Push Docker Image
       run: |
-        docker push naveen/employee-app:latest
+        docker push naveenthammisetty979/employee-app:latest
 
 
     - name: Kubernetes Deploy

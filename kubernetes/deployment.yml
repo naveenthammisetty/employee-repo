@@ -1,33 +1,20 @@
 apiVersion: apps/v1
 kind: Deployment
-
 metadata:
   name: employee-app
-
 spec:
-
   replicas: 2
-
   selector:
     matchLabels:
-      app: employee-app
-
-
+      app: employee
   template:
-
     metadata:
       labels:
-        app: employee-app
-
-
+        app: employee
     spec:
-
       containers:
-
       - name: employee-container
-
-        image: naveenthammisetty979/employee-app:latest
-
+        image: employee:latest
+        imagePullPolicy: Never
         ports:
-
         - containerPort: 8080
